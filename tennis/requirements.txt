@@ -1,0 +1,9 @@
+beautifulsoup4
+requests
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+geopy
+python-dotenv
+scikit-learn
